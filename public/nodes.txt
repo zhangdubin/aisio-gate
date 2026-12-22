@@ -1,4 +1,10 @@
-www.cloudflare-cn.com:443#克罗地亚-机房-01$sstp://vpn:vpn@vpn265277249.opengw.net:443
-ip.sb:8443#克罗地亚-机房-02$sstp://vpn:vpn@vpn457795651.opengw.net:443
-ip.sb:443#英国-机房-01$sstp://vpn:vpn@vpn266157815.opengw.net:995
-www.visa.com.sg:8443#日本-住宅-01$sstp://vpn:vpn@vpn458682530.opengw.net:1253
+openai.com:443#日本-住宅-01-线1$sstp://vpn:vpn@vpn308265309.opengw.net:1248
+www.shopify.com:443#日本-住宅-01-线2$sstp://vpn:vpn@vpn308265309.opengw.net:1248
+www.nexusmods.com:443#日本-住宅-01-线3$sstp://vpn:vpn@vpn308265309.opengw.net:1248
+ip.sb:8443#日本-住宅-02-线1$sstp://vpn:vpn@vpn195394842.opengw.net:1792
+mfa.gov.ua:443#日本-住宅-02-线2$sstp://vpn:vpn@vpn195394842.opengw.net:1792
+icook.tw:8443#日本-住宅-02-线3$sstp://vpn:vpn@vpn195394842.opengw.net:1792
+store.ubi.com:443#克罗地亚-机房-01$sstp://vpn:vpn@vpn265277249.opengw.net:443
+www.visa.com.sg:8443#俄罗斯-住宅-01-线1$sstp://vpn:vpn@vpn541430084.opengw.net:1575
+ip.sb:443#俄罗斯-住宅-01-线2$sstp://vpn:vpn@vpn541430084.opengw.net:1575
+saas.sin.fan:8443#俄罗斯-住宅-01-线3$sstp://vpn:vpn@vpn541430084.opengw.net:1575
