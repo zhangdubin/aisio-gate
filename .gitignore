@@ -1,0 +1,20 @@
+# 由 vpngate.py 运行时生成并发布到 GitHub Pages
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp-*
+.tmp_*
+pytest-of-*/
